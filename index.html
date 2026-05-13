@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Portfolio | Web Developer</title>
+    <meta name="description" content="Explore my professional portfolio featuring web development projects, skills, and services. Get in touch to discuss your next project." />
+    <meta name="keywords" content="web developer, portfolio, projects, web development, contact" />
+    <meta name="author" content="Web Developer" />
+    <link rel="canonical" href="https://yourwebsite.com/" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header>
+      <h1>Web Developer Portfolio</h1>
+      <button class="nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav aria-label="Main navigation" role="navigation">
+        <ul id="primary-navigation">
+          <li><a href="#">Home</a></li>
+          <li><a href="#about-me">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main id="main-content" role="main">
+      <section id="about-me" role="region" aria-labelledby="about-me-heading">
+        <h2 id="about-me-heading">About Me</h2>
+        <p>I'm a professional web developer with expertise in creating responsive, accessible, and high-performing websites. My focus is on delivering quality solutions that meet both user needs and business objectives.</p>
+      </section>
+      <section id="projects" role="region" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Featured Projects</h2>
+        <div class="project-filter" role="group" aria-label="Project filters">
+          <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-button" data-filter="ecommerce" aria-pressed="false">E-Commerce</button>
+          <button type="button" class="filter-button" data-filter="portfolio" aria-pressed="false">Portfolio</button>
+          <button type="button" class="filter-button" data-filter="landing" aria-pressed="false">Landing</button>
+          <button type="button" class="filter-button" data-filter="dashboard" aria-pressed="false">Dashboard</button>
+          <button type="button" class="filter-button" data-filter="mobile" aria-pressed="false">Mobile</button>
+        </div>
+        <div class="project-cards">
+          <article class="project-card" data-category="ecommerce web" itemscope itemtype="https://schema.org/CreativeWork">
+            <figure>
+              <img src="https://via.placeholder.com/600x400/0056b3/ffffff?text=E-Commerce+Platform" alt="E-commerce platform dashboard screenshot" itemprop="image" />
+              <figcaption>Responsive E-Commerce Platform</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <h3 itemprop="name">E-Commerce Platform</h3>
+              <p itemprop="description">A responsive online store with secure checkout, product management, and inventory tracking.</p>
+              <p class="project-tags">HTML · CSS · JavaScript · API</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="portfolio web" itemscope itemtype="https://schema.org/CreativeWork">
+            <figure>
+              <img src="https://via.placeholder.com/600x400/004085/ffffff?text=Portfolio+Website" alt="Portfolio website homepage screenshot" itemprop="image" />
+              <figcaption>Personal Portfolio Website</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <h3 itemprop="name">Portfolio Website</h3>
+              <p itemprop="description">A modern portfolio showcasing projects, case studies, and contact details with smooth navigation and animations.</p>
+              <p class="project-tags">HTML · CSS · JavaScript · UX</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="landing web" itemscope itemtype="https://schema.org/CreativeWork">
+            <figure>
+              <img src="https://via.placeholder.com/600x400/007bff/ffffff?text=Marketing+Landing+Page" alt="Business landing page screenshot" itemprop="image" />
+              <figcaption>Marketing Landing Page</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <h3 itemprop="name">Marketing Landing Page</h3>
+              <p itemprop="description">A conversion-focused landing page built for lead generation, featuring responsive design and clear CTAs.</p>
+              <p class="project-tags">HTML · CSS · Copywriting · Analytics</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="dashboard web" itemscope itemtype="https://schema.org/CreativeWork">
+            <figure>
+              <img src="https://via.placeholder.com/600x400/003366/ffffff?text=Admin+Dashboard" alt="Dashboard app screenshot" itemprop="image" />
+              <figcaption>Admin Dashboard App</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <h3 itemprop="name">Admin Dashboard</h3>
+              <p itemprop="description">A data-driven dashboard with charts, tables, and real-time updates for managing teams and tasks.</p>
+              <p class="project-tags">React · CSS · Data Visualization</p>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="mobile web" itemscope itemtype="https://schema.org/CreativeWork">
+            <figure>
+              <img src="https://via.placeholder.com/600x400/001f3f/ffffff?text=Mobile+First+Web+App" alt="Mobile-first web app screenshot" itemprop="image" />
+              <figcaption>Mobile-First Web App</figcaption>
+            </figure>
+            <div class="project-card-content">
+              <h3 itemprop="name">Mobile-First Web App</h3>
+              <p itemprop="description">A mobile-first application optimized for performance, accessibility, and smooth touch interactions.</p>
+              <p class="project-tags">HTML · CSS · JavaScript · Accessibility</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" role="region" aria-labelledby="skills-heading">
+        <h2 id="skills-heading">Technical Skills</h2>
+        <ul class="skills-list" role="list" aria-labelledby="skills-heading">
+          <li role="listitem">Responsive design</li>
+          <li role="listitem">Accessibility-first development</li>
+          <li role="listitem">Frontend performance optimization</li>
+        </ul>
+      </section>
+      <section id="contact" role="region" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Get In Touch</h2>
+        <p>I'd love to hear about your project. Feel free to reach out with any inquiries or collaboration opportunities.</p>
+        <form action="#" method="post" aria-label="Contact form" itemscope itemtype="https://schema.org/ContactPoint">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+          <span class="error-message" aria-live="polite"></span>
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+          <span class="error-message" aria-live="polite"></span>
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required></textarea>
+          <span class="error-message" aria-live="polite"></span>
+          <button type="submit" aria-label="Send message">Send</button>
+        </form>
+      </section>
+    </main>
+    <footer role="contentinfo">
+      <p>&copy; 2026 Web Developer Portfolio. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </footer>
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Project image preview">
+      <button type="button" class="lightbox-close" aria-label="Close preview">×</button>
+      <div class="lightbox-content">
+        <img src="" alt="" />
+        <p class="lightbox-caption"></p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
